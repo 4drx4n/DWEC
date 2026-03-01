@@ -4,32 +4,40 @@
 <head>
     <meta charset="utf-8">
     <title>Tabla de alumnos</title>
+    <script src="js/nav.js" defer></script>
     <script src="js/script.js" defer></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </head>
 
-<body>
-    <h1>Datos de alumnos</h1>
+<body class="flex flex-col text-center bg-gray-100 text-gray-900">
+    <div id="nav"></div>
+    <div class="items-center">
+        <h1 class="text-4xl mt-4">Tabla de usuarios</h1>
 
-    <!-- Filter name -->
-    <input type="text" id="busqueda" placeholder="Introduce nombre">
+        <!-- Filter name -->
+        <input type="text" id="busqueda" placeholder="Nombre a buscar" class="mt-5 py-2 px-4 font-bold">
 
-    <!-- Edit options -->
-    <table border="1" id="tablaUsuarios">
-        <caption>Datos de alumnos</caption>
-        <thead>
-            <tr>
-                <th>Acciones</th>
-                <th>Nombre</th>
-                <th>Apellido</th>
-                <th>Teléfono</th>
-                <th>Email</th>
-                <th>Sexo</th>
-            </tr>
-        </thead>
-        <tbody>
-            <!-- Filas Js -->
-        </tbody>
-    </table>
+        <!-- Table -->
+        <table id="tablaUsuarios" class="mx-auto my-5 text-center">
+            <caption class="text-2xl">Datos de alumnos</caption>
+            <thead>
+                <tr>
+                    <th class="border border-black px-2 py-1">Nombre</th>
+                    <th class="border border-black px-2 py-1">Apellido</th>
+                    <th class="border border-black px-2 py-1">Teléfono</th>
+                    <th class="border border-black px-2 py-1">Email</th>
+                    <th class="border border-black px-2 py-1">Fecha nacimiento</th>
+                    <th class="border border-black px-2 py-1">Sexo</th>
+                    <th class="border border-black px-2 py-1">Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Filas Js -->
+            </tbody>
+        </table>
+    </div>
+
 </body>
 
 </html>

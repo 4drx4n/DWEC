@@ -1,45 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
-    <title>Formulario Adrian Aguilar</title>
+    <title>Formulario usuarios</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./js/nav.js" defer></script>
+    <script src="./js/script.js" defer></script>
 </head>
 
-<body>
-    <form action="POST">
-        <label for="nombre">Nombre</label>
-        <input type="text" id="nombre" name="nombre" required>
-        <br>
+<body class="bg-gray-100">
 
-        <label for="apellido">Apellido</label>
-        <input type="text" id="apellido" name="apellido" required>
-        <br>
+    <div id="nav"></div>
 
-        <label for="contraseña">Contraseña</label>
-        <input type="password" id="Contraseña" name="Contraseña" required>
-        <br>
+    <div class="flex justify-center mt-10">
+        <form id="createForm" class="bg-white p-6 rounded shadow w-96">
 
-        <label for="telefono">Teléfono</label>
-        <input type="tel" id="telefono" name="telefono" required>
-        <br>
+            <h2 class="text-2xl mb-4 text-center">Crear usuario</h2>
 
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email" required>
-        <br>
+            <label>Nombre</label>
+            <input type="text" name="nombre" class="border w-full mb-2 p-1" required>
 
-        <label for="sexo">Sexo</label>
-        <br>
+            <label>Apellidos</label>
+            <input type="text" name="apellidos" class="border w-full mb-2 p-1" required>
 
-        <input type="radio" id="html" name="fav_language" value="HTML">
-        <label for="html">Helicóptero apache</label><br>
+            <label>Email</label>
+            <input type="email" name="email" class="border w-full mb-2 p-1" required>
 
-        <input type="radio" id="css" name="fav_language" value="CSS">
-        <label for="css">Masculino</label><br>
+            <label>Contraseña</label>
+            <input type="password" name="password" class="border w-full mb-2 p-1" required>
 
-        <input type="radio" id="javascript" name="fav_language" value="JavaScript">
-        <label for="javascript">Femenino</label>
-    </form>
+            <label>Teléfono</label>
+            <input type="tel" name="telefono" class="border w-full mb-2 p-1" required>
+
+            <label>Fecha nacimiento</label>
+            <input type="date" name="fecha_nacimiento" class="border w-full mb-2 p-1" required>
+
+            <label>Sexo</label>
+            <select name="sexo" class="border w-full mb-4 p-1">
+                <option value="M">M</option>
+                <option value="F">F</option>
+                <option value="O">O</option>
+            </select>
+
+            <button type="submit" class="bg-gray-800 text-white px-4 py-2 w-full">
+                Crear usuario
+            </button>
+
+        </form>
+    </div>
 
 </body>
 
